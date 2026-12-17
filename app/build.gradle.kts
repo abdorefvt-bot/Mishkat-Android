@@ -13,7 +13,7 @@ android {
         targetSdk = 35
         versionCode = 3
         versionName = "1.0.2"
-        buildConfigField("String", "WEB_URL", "\"https://mishkatt.framer.website\"")
+        buildConfigField("String", "WEB_URL", "\"https://mishkaatt.framer.website\"")
     }
 
     buildFeatures {
