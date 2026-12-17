@@ -57,7 +57,7 @@ class MainActivity : AppCompatActivity() {
                 ): Boolean {
                     val uri = request.url
                     val isMishkatSite = uri.scheme == "https" &&
-                        (uri.host == "mishkatt.framer.website")
+                        (uri.host == "mishkaatt.framer.website")
                     if (isMishkatSite) return false
                     return try {
                         startActivity(Intent(Intent.ACTION_VIEW, uri))
